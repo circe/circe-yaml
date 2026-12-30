@@ -2,7 +2,7 @@
 
 [![Build status](https://github.com/circe/circe-yaml/workflows/Continuous%20Integration/badge.svg)](https://github.com/circe/circe-yaml/actions)
 [![Codecov status](https://codecov.io/gh/circe/circe-yaml/branch/master/graph/badge.svg)](https://codecov.io/gh/circe/circe-yaml)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/io.circe/circe-yaml_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/io.circe/circe-yaml_2.12)
+[![Maven Central](https://img.shields.io/maven-central/v/io.circe/circe-yaml_2.12)](https://central.sonatype.com/artifact/io.circe/circe-yaml_2.12)
 
 This is a small library for parsing [YAML](https://yaml.org) into [circe](https://github.com/circe/circe)'s `Json` AST.
 You can choose from multiple YAML backends:
